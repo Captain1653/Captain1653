@@ -10,3 +10,5 @@ Working with backend services, data pipelines, and network protocols.
 #### Stack
 * **Languages:** Rust, Java, TypeScript
 * **Tech & Protocols:** TLS / X.509, S3, Docker
+
+Contact: andrei.arlou@gmail.com
